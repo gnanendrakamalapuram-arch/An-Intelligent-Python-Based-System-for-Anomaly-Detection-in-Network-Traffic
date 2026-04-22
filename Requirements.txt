@@ -1,0 +1,7 @@
+Requirements
+Python 3.9+
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
